@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "130602952110",
+    "project_id": "tija-app-797fe",
+    "storage_bucket": "tija-app-797fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:130602952110:android:b4c95e8bea47ef4b26143f",
+        "android_client_info": {
+          "package_name": "com.tija.tijapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "130602952110-es00ksnetdurqai32o1h0clv3dghv8d2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ6pGdXSkRl__Gq2Q-vy18oe9N2tQN88g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "130602952110-es00ksnetdurqai32o1h0clv3dghv8d2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
