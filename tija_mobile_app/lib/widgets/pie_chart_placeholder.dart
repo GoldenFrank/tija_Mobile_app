@@ -5,9 +5,9 @@ class PieChartPlaceholder extends StatelessWidget {
   final String title;
 
   const PieChartPlaceholder({
-    Key? key,
+    super.key,
     required this.title,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

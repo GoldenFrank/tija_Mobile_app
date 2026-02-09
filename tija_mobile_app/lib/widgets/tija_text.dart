@@ -8,10 +8,10 @@ class TijaText extends StatelessWidget {
   final FontWeight fontWeight;
 
   const TijaText({
-    Key? key,
+    super.key,
     this.fontSize = 24,
     this.fontWeight = FontWeight.w600,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

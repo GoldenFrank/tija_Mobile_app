@@ -6,10 +6,10 @@ class InsightCard extends StatelessWidget {
   final IconData? icon;
 
   const InsightCard({
-    Key? key,
+    super.key,
     required this.text,
     this.icon,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

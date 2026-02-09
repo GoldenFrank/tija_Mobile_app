@@ -6,10 +6,10 @@ class SpendingSection extends StatelessWidget {
   final String amount;
 
   const SpendingSection({
-    Key? key,
+    super.key,
     required this.label,
     required this.amount,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

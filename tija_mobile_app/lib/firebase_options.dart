@@ -1,5 +1,6 @@
 import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
-import 'package:flutter/foundation.dart' show defaultTargetPlatform, kIsWeb, TargetPlatform;
+import 'package:flutter/foundation.dart'
+    show defaultTargetPlatform, kIsWeb, TargetPlatform;
 
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
@@ -34,31 +35,31 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyBZ6pGdXSkRl__Gq2Q-vy18oe9N2tQN88g',
     appId: '1:130602952110:web:b4c95e8bea47ef4b26143f',
     messagingSenderId: '130602952110',
-    projectId: 'tija-app-797fe',
-    storageBucket: 'tija-app-797fe.firebasestorage.app',
+    projectId: 'tijafinancials-3ac6f',
+    storageBucket: 'tijafinancials-3ac6f.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
     apiKey: 'AIzaSyBZ6pGdXSkRl__Gq2Q-vy18oe9N2tQN88g',
     appId: '1:130602952110:android:b4c95e8bea47ef4b26143f',
     messagingSenderId: '130602952110',
-    projectId: 'tija-app-797fe',
-    storageBucket: 'tija-app-797fe.firebasestorage.app',
+    projectId: 'tijafinancials-3ac6f',
+    storageBucket: 'tijafinancials-3ac6f.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyBZ6pGdXSkRl__Gq2Q-vy18oe9N2tQN88g',
     appId: '1:130602952110:ios:b4c95e8bea47ef4b26143f',
     messagingSenderId: '130602952110',
-    projectId: 'tija-app-797fe',
-    storageBucket: 'tija-app-797fe.firebasestorage.app',
+    projectId: 'tijafinancials-3ac6f',
+    storageBucket: 'tijafinancials-3ac6f.firebasestorage.app',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyBZ6pGdXSkRl__Gq2Q-vy18oe9N2tQN88g',
     appId: '1:130602952110:ios:b4c95e8bea47ef4b26143f',
     messagingSenderId: '130602952110',
-    projectId: 'tija-app-797fe',
-    storageBucket: 'tija-app-797fe.firebasestorage.app',
+    projectId: 'tijafinancials-3ac6f',
+    storageBucket: 'tijafinancials-3ac6f.firebasestorage.app',
   );
 }

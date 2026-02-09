@@ -5,9 +5,9 @@ class AIBanner extends StatelessWidget {
   final VoidCallback? onTap;
 
   const AIBanner({
-    Key? key,
+    super.key,
     this.onTap,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
